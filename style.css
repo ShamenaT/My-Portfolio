@@ -1,0 +1,92 @@
+/* Shamena Thanarajah portfolio. HTML and CSS only. */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;font-family:Plus Jakarta Sans,system-ui,Arial,sans-serif;font-size:1.05rem;line-height:1.65;color:#14141A;background:#F6F5F1}
+h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.02em;font-weight:800}
+p{margin:0 0 1em;max-width:60ch}
+a{color:inherit;text-underline-offset:.22em}
+:focus-visible{outline:3px solid #14141A;outline-offset:3px}
+.wrap{width:min(100% - 2.5rem,72rem);margin-left:auto;margin-right:auto}
+.skip{position:absolute;left:-9999px;background:#14141A;color:#fff;padding:.7rem 1rem}
+.skip:focus{left:0}
+
+/* sticky header holds the contact details */
+header{position:sticky;top:0;z-index:10;background:#F6F5F1;border-bottom:1px solid #DDD9CE}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:.8rem;padding-bottom:.8rem}
+.logo{font-weight:800;text-decoration:none;font-size:1.15rem}
+.contact{display:flex;flex-wrap:wrap;gap:.3rem 1.3rem;list-style:none;margin:0;padding:0;font-weight:600;font-size:.97rem}
+.contact a{text-decoration:none;border-bottom:2px solid transparent}
+.contact a:hover{border-bottom-color:#14141A}
+.contact .l{display:none}
+@media (min-width:52rem){.contact .s{display:none}.contact .l{display:inline}}
+
+/* hero */
+.hero{padding-top:clamp(2.5rem,7vw,5rem);padding-bottom:clamp(2rem,5vw,3.5rem)}
+.dots{display:flex;gap:.5rem;margin-bottom:1.3rem}
+.dots i{width:.9rem;height:.9rem;border-radius:50%;display:block}
+.hero h1{font-size:clamp(2.6rem,8vw,5.6rem);margin-bottom:.3em}
+.role{font-weight:700;font-size:clamp(1.15rem,2.4vw,1.55rem);margin-bottom:.7rem}
+.pitch{font-size:clamp(1.1rem,2vw,1.3rem);max-width:46ch;color:#3A3A44}
+.btn{display:inline-block;margin-top:.8rem;padding:.9rem 1.6rem;border-radius:3rem;font-weight:700;text-decoration:none;background:#14141A;color:#fff}
+.btn:hover{background:#2E5D45}
+
+/* work list */
+.work{padding-bottom:clamp(3rem,8vw,5rem)}
+.work h2{font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:700;margin-bottom:1rem}
+.list{list-style:none;margin:0;padding:0;border-top:2px solid #14141A}
+.list>li{border-bottom:2px solid #14141A;transition:background .3s ease,color .3s ease}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.3rem 2rem;text-decoration:none;padding:1.1rem 1.2rem}
+.row h3{font-size:clamp(1.5rem,4vw,2.7rem)}
+.kind{font-weight:700}
+.more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s ease}
+.more>.inner{overflow:hidden;display:grid;gap:1.2rem 2.5rem;padding:0 1.2rem}
+.list>li:hover .more,.list>li:focus-within .more{grid-template-rows:1fr}
+.list>li:hover .inner,.list>li:focus-within .inner{padding-bottom:1.4rem}
+.text p{margin-bottom:.9rem}
+.tags{list-style:none;margin:0 0 1.1rem;padding:0;display:flex;flex-wrap:wrap;gap:.4rem}
+.tags li{border:1.5px solid currentColor;border-radius:2rem;padding:.05rem .75rem;font-size:.9rem;font-weight:700}
+.visit{display:inline-block;font-weight:800;padding:.6rem 1.2rem;border:2px solid currentColor;border-radius:3rem;text-decoration:none}
+.visit:hover{background:#fff;color:#14141A;border-color:#fff}
+
+/* browser preview that shows the live project, scaled down */
+.shot{display:flex;flex-direction:column;aspect-ratio:16/10;background:#fff;border-radius:.6rem;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.28);min-height:0}
+.bar{display:flex;gap:.3rem;padding:.55rem .7rem;background:#E9E6DD;flex:none}
+.live{flex:1;min-height:0;position:relative;overflow:hidden}
+.live iframe{position:absolute;top:0;left:0;width:250%;height:250%;border:0;transform:scale(.4);transform-origin:0 0;background:#fff}
+.bar i{width:.6rem;height:.6rem;border-radius:50%;background:#B9B4A6;display:block}
+/* colours flood on hover */
+.dental:hover,.dental:focus-within{background:#2E5D45;color:#E3EFE6}
+.rewild:hover,.rewild:focus-within{background:#14201A;color:#F4C430}
+.typelab:hover,.typelab:focus-within{background:#000;color:#fff}
+.bloom:hover,.bloom:focus-within{background:#241017;color:#E0A66E}
+.drift:hover,.drift:focus-within{background:#FF4D8D;color:#14141A}
+.art:hover,.art:focus-within{background:#0B7A75;color:#fff}
+.hint{margin-top:1rem;font-size:.95rem;color:#55555F}
+
+/* while a live preview is loading, the frame shows the project colour */
+.dental .shot{background:#2E5D45}
+.rewild .shot{background:#14201A}
+.typelab .shot{background:#000}
+.bloom .shot{background:#241017}
+.drift .shot{background:#FF4D8D}
+.art .shot{background:#0B7A75}
+
+/* skills */
+.skills{background:#E9E6DD;padding-top:clamp(2.5rem,6vw,4rem);padding-bottom:clamp(2.5rem,6vw,4rem)}
+.skills h2{font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:1.2rem}
+.skills ul{list-style:none;margin:0;padding:0;display:grid;gap:.8rem 2rem;font-weight:600}
+.skills li{border-left:4px solid #14141A;padding-left:.9rem}
+footer{padding-top:1.4rem;padding-bottom:1.6rem;font-size:.92rem;color:#55555F}
+
+@media (min-width:46rem){
+.more>.inner{grid-template-columns:1fr 1.35fr;align-items:center}
+.skills ul{grid-template-columns:1fr 1fr 1fr}
+}
+@media (hover:none){
+.more{grid-template-rows:1fr}
+.more>.inner{padding-bottom:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+.list>li,.more{transition:none}
+}
